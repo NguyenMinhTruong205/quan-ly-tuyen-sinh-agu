@@ -21,6 +21,20 @@ Hệ thống hỗ trợ quản lý toàn bộ quy trình đào tạo sau đại 
 
 ---
 
+
+## 👥 Phân công đóng góp thành viên
+
+| MSSV | Họ & tên | Vai trò | Nhiệm vụ chi tiết & Sản phẩm đóng góp | Đánh giá |
+| :--- | :--- | :--- | :--- | :---: |
+| **DPM235491** | Nguyễn Minh Trường | Product Owner (PO) / Team Lead | - Lập kế hoạch tiến độ, phân công nhiệm vụ, điều phối chung và thuyết trình demo sản phẩm.<br>- Cấu hình biến môi trường (`.env`), triển khai hệ thống lên Render / Vercel.<br>- Cùng thực hiện hoàn thiện tài liệu đặc tả và báo cáo Word. | Tốt |
+| **DPM235481** | Đặng Kim Thảo | Backend Developer | - Xây dựng API xác thực người dùng (Đăng ký, Đăng nhập, JWT, xác minh OTP).<br>- Phát triển API thẩm định hồ sơ, cấp mã số học viên (`SDH...`) và thông báo kết quả. | Tốt |
+| **DPM235497** | Trần Thị Thúy Vi | Backend Developer | - Thiết kế cơ sở dữ liệu trên MongoDB (User, HoSoTuyenSinh) và cấu hình lưu trữ tệp minh chứng.<br>- Xây dựng API lưu trữ tệp minh chứng, kiểm tra định dạng/trùng lặp và tích hợp Chatbot Gemini API. | Tốt |
+| **DPM235503** | Lê Thị Kim Yến | Frontend / Mobile Developer | - Xây dựng giao diện Cổng Thí sinh: Đăng ký, đăng nhập, biểu mẫu nộp hồ sơ, tải lên và bổ sung tệp minh chứng.<br>- Cùng nhóm trưởng tổng hợp, trình bày và hoàn thiện toàn bộ tài liệu báo cáo Word. | Tốt |
+| **DPM235461** | Trương Thị Huỳnh Như | Frontend / Mobile Developer | - Xây dựng giao diện Dashboard Cán bộ: Danh sách lọc hồ sơ, xem minh chứng, thẩm định và nhập điểm.<br>- Phát triển trang Tra cứu kết quả công khai và khung chatbox trợ lý ảo AI. | Tốt |
+| **DPM235405** | Lê Thị Kim Anh | DevOps | - Khởi tạo kho mã nguồn GitHub, thiết lập cấu trúc thư mục ban đầu và phân quyền thành viên. | Đóng góp ít |
+| **DPM235515** | Lê Thị Yến Nhi | DevOps | - Thiết kế, biên tập nội dung slide thuyết trình PowerPoint báo cáo đồ án. | Đóng góp ít |
+| **DPM235442** | Lương Gia Linh | QA / Security & Data Specialist | - Xây dựng 32 ca kiểm thử (`KT01`–`KT32`), kiểm thử luồng đầu–cuối, kiểm tra validation file và bảo mật phân quyền.<br>- Lập nhật ký lỗi (bug log) và rà soát đối chiếu dữ liệu trước báo cáo. | Tốt |
+
 ## 🏗 Cấu trúc thư mục dự án
 
 ```text
