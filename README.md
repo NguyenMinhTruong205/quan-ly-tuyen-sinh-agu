@@ -31,7 +31,7 @@ Hệ thống hỗ trợ quản lý toàn bộ quy trình đào tạo sau đại 
 | **DPM235497** | Trần Thị Thúy Vi | Backend Developer | - Thiết kế cơ sở dữ liệu trên MongoDB (User, HoSoTuyenSinh) và cấu hình lưu trữ tệp minh chứng.<br>- Xây dựng API lưu trữ tệp minh chứng, kiểm tra định dạng/trùng lặp và tích hợp Chatbot Gemini API. | Tốt |
 | **DPM235503** | Lê Thị Kim Yến | Frontend / Mobile Developer | - Xây dựng giao diện Cổng Thí sinh: Đăng ký, đăng nhập, biểu mẫu nộp hồ sơ, tải lên và bổ sung tệp minh chứng.<br>- Cùng nhóm trưởng tổng hợp, trình bày và hoàn thiện toàn bộ tài liệu báo cáo Word. | Tốt |
 | **DPM235461** | Trương Thị Huỳnh Như | Frontend / Mobile Developer | - Xây dựng giao diện Dashboard Cán bộ: Danh sách lọc hồ sơ, xem minh chứng, thẩm định và nhập điểm.<br>- Phát triển trang Tra cứu kết quả công khai và khung chatbox trợ lý ảo AI. | Tốt |
-| **DPM235405** | Lê Thị Kim Anh | DevOps | - Khởi tạo kho mã nguồn GitHub, thiết lập cấu trúc thư mục ban đầu và phân quyền thành viên. | Đóng góp ít |
+| **DPM235405** | Lê Thị Kim Anh | DevOps | - Khởi tạo kho mã nguồn GitHub, thiết lập cấu trúc thư mục ban đầu. | Đóng góp ít |
 | **DPM235515** | Lê Thị Yến Nhi | DevOps | - Thiết kế, biên tập nội dung slide thuyết trình PowerPoint báo cáo đồ án. | Đóng góp ít |
 | **DPM235442** | Lương Gia Linh | QA / Security & Data Specialist | - Xây dựng 32 ca kiểm thử (`KT01`–`KT32`), kiểm thử luồng đầu–cuối, kiểm tra validation file và bảo mật phân quyền.<br>- Lập nhật ký lỗi (bug log) và rà soát đối chiếu dữ liệu trước báo cáo. | Tốt |
 
